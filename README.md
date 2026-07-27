@@ -18,4 +18,4 @@ This portfolio is designed to be fast, responsive, and easy to navigate. It high
 I am currently available for freelance projects! If you are looking for a developer to help build web scrapers, landing pages, or automated tools, feel free to reach out.
 
 * [Find me on Contra](Put your Contra profile link here)
-* [Connect on LinkedIn](Put your LinkedIn link here)
+
